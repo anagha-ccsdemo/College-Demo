@@ -1,1 +1,7 @@
 This is git demo
+
+"C:/Users/anagh/OneDrive/Desktop/GIT_SPACE/College-Demo/test.txt"
+
+
+git config --global user.email "anagha.bhagyesh@gmail.com"
+  git config --global user.name "anagha-ccsdemo"
